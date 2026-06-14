@@ -1,0 +1,307 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
+.love{
+        background: radial-gradient(#f5d0d0, #ffd8cf);
+        height: 1700px;
+    }
+    header{
+    background: radial-gradient(#f5d0d0, #ffd8cf);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    height: 80px;
+}
+
+.logo{
+    flex: 1;
+}
+
+.logo-text{
+    font-size: 1.5rem;
+    color: white;
+    font-weight: bold;
+}
+
+.section1{
+    justify-content:left;
+    margin-left: 70px;
+}
+
+.section2{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    transition: .3s;
+    padding: 18px;
+}
+
+a:hover{
+    color: #333;
+    text-decoration: underline;
+}
+
+.active{
+    text-decoration: underline;
+}
+
+.rig{
+    padding: 20px 50px;
+    border: none;
+    background: white;
+    cursor: pointer;
+    font-size: 16px;
+    color: black;
+}
+
+.menu-btn{
+    display: none;
+    font-size: 35px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Tablet */
+@media(max-width:1024px){
+    a{
+        font-size:16px;
+    }
+
+    .rig{
+        padding:10px 18px;
+    }
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    header{
+        padding:15px 20px;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .section2{
+        display:none;
+    }
+
+    .section1{
+        display:none;
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background: radial-gradient(#f5d0d0, #ffd8cf);
+        flex:none;
+    }
+
+    .section1.show{
+        display:block;
+    }
+
+    .section1 ul{
+        flex-direction:column;
+        gap:0;
+    }
+
+    .section1 ul li{
+        text-align:center;
+        padding:15px;
+        border-top:1px solid rgba(255,255,255,.3);
+    }
+}
+
+.container{
+ padding-top: 100px;
+ padding-left: 70px;
+}
+
+.head{
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+ margin-left: 70px;
+  margin-bottom: 70px;
+}
+.line{
+ border-bottom: 1px solid white;
+ margin-top: 70px;
+ width:85%;
+ margin: auto;
+ margin-left: 70px;
+
+}
+.grid{
+  display: flex;
+  align-items: center;
+}
+.row{
+  display: flex;
+  width:100%;
+  padding: 50px;
+  gap:30px;
+align-items: center;
+
+}
+
+.head2{
+margin-bottom: 20px;
+font-family: Arial, Helvetica, sans-serif;
+}
+.par{
+  width:45%;
+  font-size: 25px;
+  line-height: 1.5;
+  margin-bottom: 50px;
+}
+.face{
+  width:45%;
+}
+
+.facial1{
+ width:100%;
+}
+/* SERVICES SECTION RESPONSIVE */
+
+/* Tablet */
+@media (max-width: 1024px){
+
+    .container{
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .head{
+        font-size: 40px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .line{
+        width: 95%;
+        margin-left: 0;
+    }
+
+    .row{
+        padding: 30px;
+        gap: 20px;
+    }
+
+    .par{
+        width: 50%;
+        font-size: 20px;
+    }
+
+    .face{
+        width: 50%;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 768px){
+
+    .love{
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .container{
+        padding-top: 120px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .head{
+        font-size: 35px;
+        text-align: center;
+        margin-left: 0;
+        margin-bottom: 40px;
+    }
+
+    .line{
+        width: 100%;
+        margin-left: 0;
+        margin-top: 40px;
+    }
+
+    .row{
+        flex-direction: column;
+        padding: 25px 10px;
+        text-align: center;
+    }
+
+    .par{
+        width: 100%;
+        font-size: 18px;
+        margin-bottom: 0;
+    }
+
+    .face{
+        width: 100%;
+    }
+
+    .facial1{
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    .head2{
+        font-size: 28px;
+    }
+}
+
+
+/* Small phones */
+@media (max-width: 480px){
+
+    .head{
+        font-size: 28px;
+    }
+
+    .head2{
+        font-size: 22px;
+    }
+
+    .par{
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .row{
+        padding: 20px 5px;
+    }
+
+    .logo span{
+        font-size: 1.1rem !important;
+        padding-left: 0 !important;
+    }
+
+    .menu-btn{
+        font-size: 40px;
+    }
+}

@@ -1,0 +1,94 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <div class="love">
+  <header>
+    <div class="logo">
+        <span style="font-size: 1.5em; padding-left:20px; color:white;">
+            Rigab Beauty Hub
+        </span>
+    </div>
+
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+
+    <div class="section1" id="navMenu">
+        <ul>
+            <li><a href="http://127.0.0.1:5500/joy.html">Home</a></li>
+
+            <li><a class="active" href="#">Contact</a></li>
+
+            <li><a href="http://127.0.0.1:5500/our%20service.html">My Services</a></li>
+
+            <li><a href="http://127.0.0.1:5500/our%20work.html">Our Work</a></li>
+            
+            <li><a href="http://127.0.0.1:5500/prices.html">Prices</a></li>
+        </ul>
+    </div>
+
+    <div class="section2">
+        <button class="rig">Rigab Beauty Hub</button>
+    </div>
+    </header>
+
+    <div class="contact">
+    <div class="hub">  
+        <div class="image">
+     <img class="age" src="assets/facial.jpg"> 
+     </div>  
+    </div>
+
+    <div class="leg">
+        <div class="beut">
+        <h1 class="head">Contact</h1>
+        <p>Ready to experience our exceptional beauty services? Book an appointment today and let our expert team take care of you. At Rigab Beauty Hub, we offer a wide range of services at affordable prices, ensuring that you receive the best value for your money.</p>
+
+        <p>Whether you prefer to schedule your appointment via WhatsApp, phone call, or email, we are here to assist you every step of the way. Get in touch with us now and let us help you look and feel your best. If you'd like to talk more about what you need, I'm always happy to have an informal chat.</p>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+<div class="content">
+    <h1>Want To Know More</h1>
+</div>
+<form>
+    <div class="row">
+    <div class="input-group"><label>Name</label>
+    <input type="text">
+    </div>
+
+    <div class="input-group"><label>Email address</label> 
+    <input type="text">
+    </div>
+
+    <div class="input-group"><label>Phone Number</label>
+    <input type="text">
+    </div>
+        </div>
+    <textarea>Message</textarea>
+
+  
+    <div class="checkbox-group">
+            <input type="checkbox" id="agree">
+            <label for="agree">
+                By pressing the "Submit" button, I agree that the personal data entered in the form will be processed for the purpose of processing the enquiry and providing personalised advice. I can revoke my consent at any time with effect for the future by post or e-mail.
+            </label>
+        </div>
+
+        <button type="submit">Submit</button>
+</div>
+</div>
+
+
+<script>
+function toggleMenu() {
+    document.getElementById("navMenu").classList.toggle("show");
+}
+</script>
+</body>
+</html>
